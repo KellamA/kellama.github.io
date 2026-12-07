@@ -12,3 +12,5 @@
 .chapter > p + p { margin-top: 1em; }
 
 .intro-link { margin-top: 1rem; }
+
+.project-award{color:var(--hot);font-size:clamp(20px,1.6vw,26px);line-height:1.2;margin-bottom:14px}
